@@ -175,9 +175,10 @@ Crea una función lambda desde cero, con motor *Python 3.14* y con el rol de eje
 [[./imagenes/02-lambda.png]]
 
 ** Modificación del rol de ejecución de la función Lambda
-#+begin_importante
+#+begin_quote
+[!IMPORTANT]
 Este apartado *no debe realizarse* en un entorno *Learner Lab* de Academy. Se incluye la explicación para comprender cómo proceder en un entorno de cuenta real.
-#+end_importante
+#+end_quote
 
 Para asociar la función lambda a una VPC, es necesario que el *rol de ejecución* de la función Lambda disponga de los *permisos necesarios*. Para ello, es necesario añadir la política gestionada ~AWSLambdaVPCAccessExecutionRole~ al rol de ejecución de la función Lambda.
 

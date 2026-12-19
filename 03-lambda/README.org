@@ -97,7 +97,7 @@ Para hacer la prueba en entorno local, se supone que tienes correctamente config
 Es necesario disponer de una instalación de MySQL en el equipo local. También puedes utilizar cualquier otra base de datos de tipo MySQL a la que tengas acceso. Debes tener creada una *base de datos* inicial.
 #+end_quote
 
-En primer lugar, clona el repositorio si no lo has hecho ya. Accede a la carpeta ~06-lambda/src~ y ejecuta el siguiente comando desde Visual Studio Code:
+En primer lugar, clona el repositorio si no lo has hecho ya. Accede a la carpeta ~03-lambda/src~ y ejecuta el siguiente comando desde Visual Studio Code:
 #+begin_src bash
   pip install --target ./ pymysql
 #+end_src
